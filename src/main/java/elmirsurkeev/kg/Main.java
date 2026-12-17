@@ -28,7 +28,7 @@ public class Main {
 
                 switch (choice) {
                     case 0:
-                        break;
+                        return;
                     case 1:
                         actionCat.startApp();
                         break;
